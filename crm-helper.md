@@ -4,7 +4,7 @@ _Last updated: July 30, 2026_
 
 CRM Helper — Suivi → Calendrier is a Chrome extension that creates or updates Google Calendar events from Talented Closers CRM follow-up tasks on lead pages you open.
 
-Application home page: [bavasak.com/crm-helper](https://bavasak.com/crm-helper/)
+Application home page: [bavasak.com/crm-helper-app.html](https://bavasak.com/crm-helper-app.html)
 
 ## Data collection
 

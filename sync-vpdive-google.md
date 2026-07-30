@@ -4,6 +4,8 @@ _Last updated: June 10, 2026_
 
 VPDive → Google Calendar Sync is a Chrome extension that synchronizes a dive club's VPDive calendar into the user's own Google Calendar.
 
+Application home page: [bavasak.com/vpdive/](https://bavasak.com/vpdive/)
+
 ## Data collection
 
 **The developer collects no data.** The extension has no backend server, no analytics, and no tracking. No personal data ever leaves your browser except as described below.
